@@ -5,6 +5,9 @@
 <title>White Nights</title>
 <meta name="claude:search" content="A visual novel of Dostoevsky's White Nights, complete and unabridged, set in a dreamlike 1840s St Petersburg. You read by clicking through scenes with anime-style characters, painted 2.5D streets and canals, music, rollback, save slots, chapter select, reading progress, English and Arabic text, and accessibility settings. Similar to a Ren'Py game.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="White Nights">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
 <link rel="stylesheet" href="css/game.css">
@@ -27,6 +30,7 @@
   <div id="toast" role="status"></div>
 </main>
 <section id="title"><h1>White Nights</h1><p id="boot" role="status">Painting the city…</p></section>
+<button id="full" data-do="full" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path class="in" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/><path class="out" d="M9 4v5H4M20 9h-5V4M15 20v-5h5M4 15h5v5"/></svg></button>
 <section id="menu" hidden></section>
 <dialog id="ask"></dialog>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
