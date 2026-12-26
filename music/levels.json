@@ -1,0 +1,159 @@
+{
+ "title": {
+  "Piano melody": -23.53,
+  "Piano left hand": -27.06,
+  "Guitar": -26.79,
+  "Choir": -21.8,
+  "Strings": -17.33,
+  "Violins": -18.58,
+  "Cello": -15.04,
+  "Celesta": -21.89,
+  "Bell": -21.63
+ },
+ "lonely": {
+  "Cor anglais": -18.59,
+  "Clarinet": -18.9,
+  "Cello": -13.48,
+  "Piano": -24.9,
+  "Strings": -19.5,
+  "Choir": -19.02,
+  "Bass": -17.99
+ },
+ "houses": {
+  "Accordion": -21.71,
+  "Music box": -30.25,
+  "Clarinet": -18.78,
+  "Pizzicato bass": -28.94,
+  "Pizzicato": -28.97,
+  "Accordion chords": -25.22,
+  "Strings": -19.32,
+  "Domra": -23.03
+ },
+ "exodus": {
+  "Pizzicato bass": -29.37,
+  "Pizzicato": -33.23,
+  "Bassoon": -17.77,
+  "Clarinet": -17.64,
+  "Oboe": -16.2,
+  "Flute": -16.47,
+  "Violins": -19.53,
+  "Strings": -17.66,
+  "Horn": -16.01,
+  "Domra": -24.59,
+  "Choir": -17.67
+ },
+ "country": {
+  "Flute": -13.23,
+  "Oboe": -15.26,
+  "Clarinet": -18.14,
+  "Violins": -19.98,
+  "Domra": -24.01,
+  "Harp": -21.26,
+  "Strings": -17.88,
+  "Choir": -20.94,
+  "Basses": -16.21,
+  "Horn": -16.23
+ },
+ "canal": {
+  "Low strings": -12.95,
+  "Basses": -18.98,
+  "Bell": -18.78,
+  "Celesta": -23.14,
+  "Cello": -16.03,
+  "Choir": -11.64
+ },
+ "danger": {
+  "Low piano": -22.61,
+  "Tremolo": -22.33,
+  "Cellos": -15.25,
+  "Violas": -21.24,
+  "Basses": -16.91,
+  "Timpani": -19.22,
+  "Piano octaves": -22.08
+ },
+ "together": {
+  "Piano melody": -26.2,
+  "Piano left hand": -27.71,
+  "Violin": -16.8,
+  "Cello": -14.77,
+  "Flute": -16.05,
+  "Strings": -18.92,
+  "Accordion": -25.56,
+  "Guitar": -29.1,
+  "Domra": -24.21
+ },
+ "tomorrow": {
+  "Piano melody": -26.45,
+  "Piano left hand": -27.51,
+  "Violins": -19.64,
+  "Cello": -15.9,
+  "Strings": -17.28,
+  "Basses": -16.06,
+  "Harp": -17.25,
+  "Celesta": -29.51,
+  "Oboe": -16.97,
+  "Choir": -18.37,
+  "Bell": -20.97
+ },
+ "rain": {
+  "Drops": -32.48,
+  "Piano": -28.73,
+  "Cello": -15.27,
+  "Oboe": -16.03,
+  "Violas": -19.83,
+  "Strings": -17.3,
+  "Basses": -19.35
+ },
+ "romance": {
+  "Violin": -15.87,
+  "Guitar": -27.34,
+  "Cello": -15.06,
+  "Violins": -18.61,
+  "Domra": -23.49,
+  "Strings": -18.04,
+  "Choir": -19.7
+ },
+ "farewell": {
+  "Piano": -26.75,
+  "Violins": -18.04,
+  "Cello": -15.06,
+  "Flute": -13.92,
+  "Horn": -16.14,
+  "Strings": -17.54,
+  "Choir": -18.93,
+  "Basses": -16.3,
+  "Bell": -19.89
+ },
+ "grandmother": {
+  "Balalaika": -24.38,
+  "Bayan": -23.67,
+  "Bassoon": -18.25,
+  "Clarinet": -18.06,
+  "Music box": -32.66,
+  "Pizzicato bass": -27.78,
+  "Guitar": -28.1,
+  "Bayan chords": -25.36
+ },
+ "opera": {
+  "Violins": -18.73,
+  "Cellos": -14.19,
+  "Flute": -14.31,
+  "Oboe": -18.49,
+  "Horn": -15.95,
+  "Polonaise": -20.66,
+  "Basses": -29.41,
+  "Harp": -20.39,
+  "Timpani": -21.25
+ },
+ "dreams": {
+  "Violin": -15.95,
+  "Violins": -17.34,
+  "Flute": -12.65,
+  "Clarinet": -18.74,
+  "Celesta": -23.25,
+  "Harp": -20.09,
+  "Cello": -15.28,
+  "Strings": -18.34,
+  "Choir": -19.73
+ }
+}

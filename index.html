@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>White Nights</title>
+<meta name="claude:search" content="A visual novel of Dostoevsky's White Nights, complete and unabridged, set in a dreamlike 1840s St Petersburg. You read by clicking through scenes with anime-style characters, painted 2.5D streets and canals, music, rollback, save slots, chapter select, reading progress, English and Arabic text, and accessibility settings. Similar to a Ren'Py game.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Atkinson+Hyperlegible:wght@400;700&family=Noto+Sans+Arabic:wght@400;700&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap">
+<link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+<canvas id="stage" aria-hidden="true"></canvas>
+<canvas id="snap" aria-hidden="true"></canvas>
+<div id="veil" aria-hidden="true"></div>
+<main id="game">
+  <div id="caption" aria-live="polite"></div>
+  <div id="choices" role="group" hidden></div>
+  <section id="say" hidden>
+    <div id="who"></div>
+    <p id="line" aria-hidden="true"></p>
+    <nav id="quick"></nav>
+    <div id="meter"></div>
+  </section>
+  <div id="reader" class="sr" aria-live="assertive"></div>
+  <div id="card" aria-hidden="true"></div>
+  <div id="toast" role="status"></div>
+</main>
+<section id="title"><h1>White Nights</h1><p id="boot" role="status">Painting the city…</p></section>
+<section id="menu" hidden></section>
+<dialog id="ask"></dialog>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="js/compat.js"></script>
+<script src="js/turnaround.js"></script>
+<script src="js/cast.js"></script>
+<script src="js/art.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/sets.js"></script>
+<script src="js/places.js"></script>
+<script src="js/game.js"></script>
+<script src="js/rpy.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
